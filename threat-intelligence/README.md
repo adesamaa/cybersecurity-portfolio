@@ -12,7 +12,7 @@ ATT&CK Navigator layers mapping every technique I encountered across my hands-on
 
 Full mapping with evidence: [mitre-attack-mapping.md](./Mitre-attack-mapping.md)
 
-** To explore a layer:** open
+**To explore a layer:** open
 https://mitre-attack.github.io/attack-navigator/ , choose 
 **Open Existing Layer**, then **Upload from local** and select a JSON file.
 
