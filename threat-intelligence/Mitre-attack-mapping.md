@@ -34,6 +34,7 @@
 
 ## 5. SOC335 Privilege Escalation 
 ![SOC335 ATT&CK Mapping](mitre-soc335.svg)
+
 | Technique | What I observed |
 | --- | --- |
 | T1059.001 PowerShell | PowerShell was the parent of the malicious process |
