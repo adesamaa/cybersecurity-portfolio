@@ -13,6 +13,7 @@ SOC Analyst in progress | Blue Team
 | [Python Security Scripts](./python-scripts/README.md) | Three security automation scripts: log parser, hash checker, and port scanner | Python, VirusTotal API |
 | [Incident Response Playbooks](./incident-response-playbook/README.md) | Three incident response playbooks for phishing, brute force, and malware incidents following NIST SP 800-61 | NIST Framework |
 | [Vulnerability Assessment Report](./vulnerability-assessment/README.md) | Full VA report on Metasploitable 2 - 188 vulnerabilities found including 10 Critical | Nessus Essentials, VirtualBox, Metasploitable 2 |
+| [MITRE ATT&CK Mapping](./threat-intelligence/README.md) | ATT&CK Navigator layers mapping techniques from five hands-on investigations | MITRE ATT&CK Navigator | 
 
 
 ## Connect 
